@@ -1,0 +1,1 @@
+What started as a small side project to see how to uniformly support various filter types has slowly grown into a filter managing framework. The vision of this project is to support your usual filter types and provide a framework to build upon new filters according to the original abstraction.
