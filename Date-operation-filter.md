@@ -1,0 +1,1 @@
+Info about date operation filter
