@@ -1,8 +1,8 @@
 ### Sidenav
 
 - [**Home**](home)
-- **Usage**
-  - [Vision](vision)
+- [**Usage**](usage)
 - [**Filters**](filters)
 - **Backstory**
   - [Original idea](original-idea)
+  - [Vision](vision)
