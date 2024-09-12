@@ -1,6 +1,6 @@
 ### Sidenav
 
-- **Home**
+- [**Home**](#company-overview)
 - **About**
   - [Company Overview](#company-overview)
   - [Team](#team)
