@@ -1,0 +1,1 @@
+Info about number operation filter
