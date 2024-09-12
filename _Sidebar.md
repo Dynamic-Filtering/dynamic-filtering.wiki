@@ -1,8 +1,8 @@
 ### Sidenav
 
-- [**Home**](#company-overview)
+- [**Home**](#home)
 - **About**
-  - [Company Overview](#company-overview)
+  - [Company Overview](#vision
   - [Team](#team)
   - [Careers](#careers)
 - **Services**
