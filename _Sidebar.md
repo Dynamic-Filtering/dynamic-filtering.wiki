@@ -7,7 +7,11 @@
     - [**Number operation filter**](number-operation-filter)
     - [**Date operation filter**](date-operation-filter)
   - [**Select filters**](select-filters)
+    - [**Single select filter**](single-select-filter)
+    - [**Multi select filter**](multi-select-filter)
   - [**Range filters**](range-filters)
+    - [**Number range filter**](number-range-filter)
+    - [**Date range filter**](date-range-filter)
 - **Misc**.
   - [**Original idea**](original-idea)
   - [**Vision**](vision)
