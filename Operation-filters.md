@@ -19,4 +19,4 @@ Removing the stored condition from the list of conditions is not specific to the
 
 ## Usage
 
-The `AbstractOperationFilter` class is an abstract class and can therefore not be instanciated directly. In order to use a abstract operation filter you would have to instanciate an implementing type or create an implementation that extends the `AbstractOperationFilter` class.
+The `AbstractOperationFilter` class is abstract and can therefore not be instantiated directly. To use an abstract operation filter you would have to instantiate an implementing type or create an implementation that extends the `AbstractOperationFilter` class.
