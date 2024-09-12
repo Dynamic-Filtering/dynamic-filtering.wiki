@@ -2,7 +2,7 @@
 
 - [**Home**](#home)
 - **About**
-  - [Company Overview](#vision
+  - [Company Overview](#vision)
   - [Team](#team)
   - [Careers](#careers)
 - **Services**
