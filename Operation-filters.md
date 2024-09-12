@@ -1,0 +1,1 @@
+Info about the operation filter abstraction
