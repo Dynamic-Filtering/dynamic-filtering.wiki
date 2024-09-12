@@ -3,6 +3,9 @@
 - [**Usage**](usage)
 - [**Filters**](filters)
   - [**Operation filters**](operation-filters)
+    - [**String operation filter**](string-operation-filter)
+    - [**Number operation filter**](number-operation-filter)
+    - [**Date operation filter**](date-operation-filter)
   - [**Select filters**](select-filters)
   - [**Range filters**](range-filters)
 - **Misc**.
