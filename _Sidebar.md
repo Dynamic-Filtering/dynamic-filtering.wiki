@@ -12,6 +12,7 @@
   - [**Range filters**](range-filters)
     - [**Number range filter**](number-range-filter)
     - [**Date range filter**](date-range-filter)
+  - [**Filter manager service**](filter-manager-service)
 - **Misc**.
   - [**Original idea**](original-idea)
   - [**Vision**](vision)
