@@ -4,7 +4,7 @@
 
 The `Filter` class is an **abstract** base class that represents a filter used for managing conditions. This class provides common functionality required to implement filters in an application, such as handling filter conditions, triggering events when filters are applied or reset, and managing filter metadata (e.g., column name and display label).
 
-### Generic Parameters
+## Class: `Filter`
 
 The `Filter` class is generic and uses two type parameters:
 
@@ -16,14 +16,6 @@ The `Filter` class is generic and uses two type parameters:
   - `InOperation`
 
 These operations represent different ways of filtering the data (e.g., comparison, equality, pattern matching, inclusion).
-
----
-
-### Class Definition
-
-```typescript
-export abstract class Filter<T, R extends | ComparisonOperation | EqualOperation | LikeOperation | InOperation>
-```
 
 ### Constructor
 
@@ -39,69 +31,89 @@ constructor(column: string, label: string, conditions?: Condition<T, R>[])
 
 ### Properties
 
-#### `column: string`
+#### `column` (public readonly)
 
-**Description**: The name of the column or field to which this filter is applied.
+```typescript
+public readonly column: string;
+```
 
-**Access**: `public readonly`
+- **Type:** `string`
+- **Description:** The name of the column or field that this filter applies to.
 
-#### `label: string`
+#### `label` (public readonly)
 
-**Description**: The label or display name of this filter. This is typically used in the user interface to describe the filter.
+```typescript
+public readonly label: string;
+```
 
-**Access**: `public readonly`
+- **Type:** `string`
+- **Description:** The label or display name of this filter. This is typically used in the user interface to describe the filter.
 
-#### `_conditions: Condition<T, R>[]`
+#### `_conditions` (protected)
 
-**Description**: A list of conditions associated with this filter. These conditions define the logic applied to filter the dataset.
+```typescript
+protected _conditions: Condition<T, R>[] = [];
+```
 
-**Access**: `protected`
+- **Type:** `Condition<T, R>[]`
+- **Description:** A list of conditions associated with this filter. These conditions define the logic applied to filter the dataset.
 
-#### `conditions: Condition<T, R>[]`
+#### `conditions` (public)
 
-**Description**: Getter method that returns the list of filter conditions.
+```typescript
+conditions: Condition < T, R > [];
+```
 
-**Access**: `public`
+- **Type:** `Condition<T, R>[]`
+- **Description:** Getter method that returns the list of filter conditions.
+- **Returns**: An array of `Condition` instances representing the current filter conditions.
 
-**Returns**: An array of `Condition` instances representing the current filter conditions.
+#### `_onReset` (private)
 
-#### `_onReset: EventEmitter<void>`
+```typescript
+_onReset: EventEmitter;
+```
 
-**Description**: An event emitter that emits an event when the filter is reset.
+- **Type:** `EventEmitter`
+- **Description:** An event emitter that emits an event when the filter is reset.
 
-**Access**: `private`
+#### `onReset` (public)
 
-#### `onReset: EventEmitter<void>`
+```typescript
+onReset: EventEmitter;
+```
 
-**Description**: Getter method that returns the `EventEmitter` triggered when the filter is reset.
+- **Type:** `EventEmitter`
+- **Description:** Getter method that returns the `EventEmitter` triggered when the filter is reset.
 
-**Access**: `public`
+#### `_onApply` (private)
 
-**Returns**: An `EventEmitter` that emits a `void` event when the filter is reset.
+```typescript
+_onApply: EventEmitter;
+```
 
-#### `_onApply: EventEmitter<void>`
+- **Type:** `EventEmitter`
+- **Description:** An event emitter that emits an event when the filter is applied.
 
-**Description**: An event emitter that emits an event when the filter is applied.
+#### `onApply` (public)
 
-**Access**: `private`
+```typescript
+onApply: EventEmitter;
+```
 
-#### `onApply: EventEmitter<void>`
-
-**Description**: Getter method that returns the `EventEmitter` triggered when the filter is applied.
-
-**Access**: `public`
-
-**Returns**: An `EventEmitter` that emits a `void` event when the filter is applied.
+- **Type:** `EventEmitter`
+- **Description:** Getter method that returns the `EventEmitter` triggered when the filter is applied.
 
 ### Methods
 
-#### `reset(): void`
+#### `reset` (public)
 
-**Description**: Clears all conditions from the filter and emits the `onReset` event to notify that the filter has been reset.
+```typescript
+reset(): void;
+```
 
-**Usage**: This method should be called when the filter is to be cleared (e.g., when the user clicks a "reset filter" button in the UI).
-
----
+- **Type:** `void`
+- **Description:** Clears all conditions from the filter and emits the `onReset` event to notify that the filter has been reset.
 
 ## Example Usage
 
