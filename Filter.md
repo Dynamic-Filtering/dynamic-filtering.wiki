@@ -115,7 +115,11 @@ reset(): void;
 - **Type:** `void`
 - **Description:** Clears all conditions from the filter and emits the `onReset` event to notify that the filter has been reset.
 
-## Example Usage
+## Usage
+
+The `Filter` class provides a flexible and reusable foundation for creating filters in an application. It manages filter metadata, handles filter conditions, and triggers important events when the filter state changes.
+
+### Example usage
 
 Suppose you have a column `age` that you want to filter using comparison operations (`>`, `<`, `>=`, `<=`). You could create a subclass of the `Filter` class to implement this specific functionality ([see here](number-operation-filter)).
 
@@ -131,7 +135,3 @@ Once created, the `AgeFilter` could be instantiated as follows:
 const ageFilter = new AgeFilter("age", "Age Filter");
 ageFilter.reset(); // Clears conditions and emits the reset event.
 ```
-
-## Conclusion
-
-The `Filter` class provides a flexible and reusable foundation for creating filters in an application. It manages filter metadata, handles filter conditions, and triggers important events when the filter state changes.
