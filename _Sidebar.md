@@ -15,4 +15,3 @@
   - [**Filter manager service**](filter-manager-service)
 - **Misc**.
   - [**Original idea**](original-idea)
-  - [**Vision**](vision)

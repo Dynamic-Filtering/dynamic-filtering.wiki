@@ -1,4 +1,4 @@
-The original idea of the dynamic filtering project was to find a way to uniformly handle various types of filters. The way we tried to achieve this is by finding an abstraction for a filter that fits several (if not most) filter types. The base of this abstraction lies in the thought that most filters can be thought of as being one or multiple condition(s). A condition is a building block for supporting abstract filters. It consists of a column, operation, and value:
+The original idea of the dynamic filtering project was to find a way to uniformly handle various types of filters. The way we tried to achieve this is by finding an abstraction for a filter that fits several (if not most) filter types. The base of this abstraction lies in the thought that most filters can be thought of as being one or multiple conditions. A condition is a building block for supporting abstract filters. It consists of a column, operation, and value:
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/f817ce17-a403-4c25-823d-3dd9ed6cea2d" alt="Filter">
