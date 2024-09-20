@@ -1,7 +1,6 @@
 ### Navigation
 
 - [**Home**](home)
-- [**Usage**](usage)
 - [**Filter**](filter)
   - [**Operation filter**](operation-filter)
     - [**String operation filter**](string-operation-filter)
